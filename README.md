@@ -7,3 +7,5 @@ Helps a creator spot and evaluate a rising sound or format trend and decide whet
 Run `/trend-radar` followed by the trend and what you have observed — or just say "Should I join this trend" or "Is this sound trending".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
